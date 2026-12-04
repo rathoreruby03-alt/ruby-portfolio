@@ -4,8 +4,8 @@ import { FiArrowUpRight, FiArrowRight, FiGithub, FiLinkedin, FiMail, FiMenu, FiX
 const projects = [
   {
     number: "01", name: "Scribble_Clone", type: "Online multiplayer game",
-    description: "A real-time multiplayer drawing and guessing game, built with React, Django REST framework, MySQL and JWT authentication.",
-    stack: ["React", "Django REST", "MySQL", "JWT"], tone: "mint", mark: "SCRIBBLE",
+    description: "A real-time multiplayer drawing and guessing game, built with React, Spring Boot, MySQL and JWT authentication.",
+    stack: ["React", "Spring Boot", "MySQL", "JWT"], tone: "mint", mark: "SCRIBBLE",
     link: "https://github.com/rathoreruby03-alt"
   },
   {
