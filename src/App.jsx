@@ -4,7 +4,7 @@ import { FiArrowUpRight, FiArrowRight, FiGithub, FiLinkedin, FiMail, FiMenu, FiX
 const projects = [
   {
     number: "01", name: "Scribble_Clone", type: "Online multiplayer game",
-    description: "A fitness experience with a React frontend and a Django REST backend, designed around clear flows and practical user interactions.",
+    description: "A real-time multiplayer drawing and guessing game, built with React, Django REST framework, MySQL and JWT authentication.",
     stack: ["React", "Django REST", "MySQL", "JWT"], tone: "mint", mark: "SCRIBBLE",
     link: "https://github.com/rathoreruby03-alt"
   },
