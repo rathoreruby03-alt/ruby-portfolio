@@ -6,13 +6,13 @@ const projects = [
     number: "01", name: "Scribble_Clone", type: "Online multiplayer game",
     description: "A real-time multiplayer drawing and guessing game, built with React, Spring Boot, MySQL and JWT authentication.",
     stack: ["React", "Spring Boot", "MySQL", "JWT"], tone: "mint", mark: "SCRIBBLE",
-    link: "https://github.com/rathoreruby03-alt"
+    link: "https://skribble-frontend-sigma.vercel.app/"
   },
   {
     number: "02", name: "ShopSphere", type: "E-commerce",
     description: "A responsive shopping interface with product discovery, structured pages and a clean, conversion-focused experience.",
     stack: ["React", "JavaScript", "CSS", "REST API"], tone: "lavender", mark: "SHOP",
-    link: "https://github.com/rathoreruby03-alt"
+    link: "https://shopsphere-frontend.vercel.app/"
   },
   {
     number: "03", name: "Eternam Wellness", type: "Wellness website",
