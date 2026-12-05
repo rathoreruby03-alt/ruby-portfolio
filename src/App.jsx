@@ -12,7 +12,7 @@ const projects = [
     number: "02", name: "ShopSphere", type: "E-commerce",
     description: "A responsive shopping interface with product discovery, structured pages and a clean, conversion-focused experience.",
     stack: ["React", "JavaScript", "CSS", "REST API"], tone: "lavender", mark: "SHOP",
-    link: "https://shopsphere-frontend.vercel.app/"
+    link: "https://shopsphere-frontend-tau.vercel.app/"
   },
   {
     number: "03", name: "Eternam Wellness", type: "Wellness website",
