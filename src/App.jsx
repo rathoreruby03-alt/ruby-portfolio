@@ -17,7 +17,7 @@ const projects = [
   {
     number: "03", name: "Eternam Wellness", type: "Wellness website",
     description: "Website and admin-dashboard development, including voucher management flows and frontend/backend integration.",
-    stack: ["React", "Node.js", "Express", "MySQL"], tone: "peach", mark: "EW",
+    stack: ["React", "Node.js", "PHP", "MySQL"], tone: "peach", mark: "EW",
     link: "https://github.com/rathoreruby03-alt"
   },
   {
@@ -29,14 +29,14 @@ const projects = [
   {
     number: "05", name: "SplitEasy", type: "Expense splitting app",
     description: "A simple app to split expenses among friends and family, with features for adding transactions and viewing balances.",
-    stack: ["React", "Node.js", "Express", "MySQL"], tone: "green", mark: "SPLIT",
+    stack: ["React", "Node.js", "PHP", "MySQL"], tone: "green", mark: "SPLIT",
     link: "https://spliteasy-nine-inky.vercel.app/"
   }
 ];
 
 const skills = [
   { title: "Frontend", items: "HTML · CSS · JavaScript · React · Bootstrap · Tailwind CSS" },
-  { title: "Backend", items: "Java · Spring Boot · Node.js · Express.js · REST APIs" },
+  { title: "Backend", items: "Java · Spring Boot · Node.js · PHP · REST APIs" },
   { title: "Database", items: "MySQL · MongoDB · JDBC · JPA · Hibernate" },
   { title: "Tools", items: "Git · GitHub · Postman · VS Code · IntelliJ IDEA" }
 ];
