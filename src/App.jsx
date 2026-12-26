@@ -29,7 +29,7 @@ const projects = [
   {
     number: "05", name: "SplitEasy", type: "Expense splitting app",
     description: "A simple app to split expenses among friends and family, with features for adding transactions and viewing balances.",
-    stack: ["React", "Node.js", "PHP", "MySQL"], tone: "green", mark: "SPLIT",
+    stack: ["React", "Node.js", "MongoDB", "MySQL"], tone: "green", mark: "SPLIT",
     link: "https://spliteasy-nine-inky.vercel.app/"
   }
 ];
