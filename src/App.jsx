@@ -25,6 +25,12 @@ const projects = [
     description: "A study-focused application concept built to organise learning tasks and make progress easier to manage.",
     stack: ["React", "Vite", "Bootstrap"], tone: "blue", mark: "STUDY",
     link: "https://github.com/rathoreruby03-alt"
+  },
+  {
+    number: "05", name: "SplitEasy", type: "Expense splitting app",
+    description: "A simple app to split expenses among friends and family, with features for adding transactions and viewing balances.",
+    stack: ["React", "Node.js", "Express", "MySQL"], tone: "green", mark: "SPLIT",
+    link: "https://spliteasy-nine-inky.vercel.app/"
   }
 ];
 
@@ -126,7 +132,7 @@ function App() {
 
       <section className="experience-section">
         <div className="section-head"><SectionLabel>EXPERIENCE</SectionLabel><span className="section-count">03 — JOURNEY</span></div>
-        <div className="experience-row"><span className="exp-date">2026 — PRESENT</span><div><h3>Web Developer Intern</h3><p>XL Management Services</p></div><span className="exp-detail">Frontend development · UI implementation</span><FiArrowUpRight /></div>
+        <div className="experience-row"><span className="exp-date">Sep 2026 - Dec 2026</span><div><h3>Web Developer Intern</h3><p>XL Management Services</p></div><span className="exp-detail">Frontend development · UI implementation</span><FiArrowUpRight /></div>
         <div className="experience-note">Learning, building, iterating — one project at a time.</div>
       </section>
 
