@@ -17,7 +17,7 @@ const projects = [
   {
     number: "03", name: "Eternam Wellness", type: "Wellness website",
     description: "Website and admin-dashboard development, including voucher management flows and frontend/backend integration.",
-    stack: ["React", "Node.js", "PHP", "MySQL"], tone: "peach", mark: "EW",
+    stack: ["React", "Node.js", "MySQL"], tone: "peach", mark: "EW",
     link: "https://github.com/rathoreruby03-alt"
   },
   {
